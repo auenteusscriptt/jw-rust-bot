@@ -17,6 +17,12 @@ Türkçe Discord yönetimi, klan başvuruları, çekilişler, Wipe React ve sür
 | `COMMAND_GUILD_ID` | Çoklu sunucu kullanımında boş bırakın. Doldurursanız ilk altı komut test sunucusuna kaydedilir. Ticket, çekiliş ve durum komutları her sunucuya ayrıca kaydedilir. |
 | `DB_PATH` | Varsayılan `./data/rust.sqlite`. Kalıcı yerel disk kullanın. |
 
+### Node.js 24 kullanan VDS panelleri
+
+Arşivi panelin ana dizinine çıkarın. `index.js`, `package.json`, `.env` ve `src/` aynı dizinde olmalı. Ana dosyayı `index.js` olarak seçin. Panel paketleri otomatik kurmuyorsa `npm ci --omit=dev` çalıştırın. Botu panelden başlatın.
+
+Depo ve VDS arşivi derlenmiş `src/built/` dosyalarını içerir. Panelde derleme gerekmez. Geliştirme sırasında TypeScript dosyalarını değiştirdiğinizde `npm ci --include=dev` ve `npm test` çalıştırıp güncellenen `src/built/` dosyalarını da Git'e ekleyin.
+
 ### Windows VDS
 
 1. Proje dizinindeki **kurulum.cmd** dosyasını çalıştırın. Bağımlılıklar kurulur, TypeScript derlenir ve eksikse `.env` oluşturulur. Mevcut ayarlar korunur.

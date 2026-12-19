@@ -9,7 +9,6 @@ node_modules/
 *.bak
 /RDT-Inceleme/
 /JW-Rust*.png
-/src/built/
 data/
 *.sqlite*
 *.log
