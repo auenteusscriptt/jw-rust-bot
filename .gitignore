@@ -1,0 +1,15 @@
+node_modules/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.zip
+*.db*
+*.bak
+/RDT-Inceleme/
+/JW-Rust*.png
+/src/built/
+data/
+*.sqlite*
+*.log

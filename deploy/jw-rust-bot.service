@@ -1,0 +1,24 @@
+[Unit]
+Description=JW Rust Discord bot
+Wants=network-online.target
+After=network-online.target
+StartLimitIntervalSec=300
+StartLimitBurst=5
+
+[Service]
+Type=simple
+User=jwrust
+Group=jwrust
+WorkingDirectory=/opt/jw-rust-bot
+ExecStart=/usr/bin/env node /opt/jw-rust-bot/index.js
+Restart=always
+RestartSec=15
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectHome=true
+ProtectSystem=strict
+ReadWritePaths=/opt/jw-rust-bot/data
+
+[Install]
+WantedBy=multi-user.target
